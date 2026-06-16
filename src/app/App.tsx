@@ -87,22 +87,10 @@ export default function App() {
   };
 
   return (
-    <div
-      className="min-h-screen w-full flex items-center justify-center"
-      style={{ background: 'gray' }}
-    >
-      {/* Phone frame */}
+    <div className="w-full h-[100svh] flex items-center justify-center bg-black sm:bg-[gray]">
+      {/* Phone frame: full-screen on mobile, framed mockup on larger screens */}
       <div
-        className="relative overflow-hidden"
-        style={{
-          width: '100%',
-          maxWidth: '430px',
-          height: '100svh',
-          maxHeight: '932px',
-          background: '#000000',
-          boxShadow: '0 40px 120px rgba(0,0,0,0.9), 0 0 0 1px rgba(255,255,255,0.08)',
-          borderRadius: 'clamp(0px, calc((100vw - 430px) / 2 + 10px), 48px)',
-        }}
+        className="relative overflow-hidden w-full h-[100svh] bg-black sm:max-w-[430px] sm:max-h-[932px] sm:rounded-[48px] sm:shadow-[0_40px_120px_rgba(0,0,0,0.9),0_0_0_1px_rgba(255,255,255,0.08)]"
       >
 
         {/* Onboarding */}
